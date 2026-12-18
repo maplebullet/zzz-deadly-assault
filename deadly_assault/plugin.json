@@ -1,14 +1,14 @@
 {
   "id": "deadly_assault",
   "name": "危局强袭战",
-  "summary": "自动进入危局强袭战（试炼模式），检测到「全部应用」自动跳过生成等待，挑战三首领并领奖；支持双周交替周期判断与分天运行模式。",
-  "version": "1.2.2",
-  "versionCode": 6,
+  "summary": "maplebullet 维护的分支。修复选定敌方后找不到「下一步」的问题，支持试炼三首领挑战、智能配队和领奖。",
+  "version": "1.2.3",
+  "versionCode": 7,
   "author": {
-    "name": "PoorKid1112、ShadowLemoon、ChenLliujie",
-    "url": "https://github.com/PoorKid1112"
+    "name": "maplebullet（分支维护） · PoorKid1112、ShadowLemoon、ChenLliujie",
+    "url": "https://github.com/maplebullet"
   },
-  "homepage": "https://github.com/PoorKid1112/zzz-deadly-assault",
+  "homepage": "https://github.com/maplebullet/zzz-deadly-assault",
   "cover": "assets/cover.webp",
   "risk": [
     "automation",
